@@ -29,7 +29,7 @@ struct ParticleSystemDOD {
 };
 
 int main() {
-    const int N = 1000000; // 1 Million particles
+    const int N = 1000000000; // 1 Million particles
     const int iterations = 1000;
 
     // --- SETUP OOP ---
