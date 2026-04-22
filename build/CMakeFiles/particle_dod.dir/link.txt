@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -ffast-math -march=native -Wl,--dependency-file=CMakeFiles/particle_dod.dir/link.d CMakeFiles/particle_dod.dir/src/main.cpp.o CMakeFiles/particle_dod.dir/src/aos_system.cpp.o CMakeFiles/particle_dod.dir/src/soa_system.cpp.o -o particle_dod  /usr/lib/x86_64-linux-gnu/libSDL2.so
