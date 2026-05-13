@@ -124,7 +124,7 @@ static void run_benchmark(SDL_Window* win) {
     }
 
     std::vector<BenchmarkResult> results;
-    std::vector<int> counts = { 100'000, 500'000, 1'000'000, 5'000'000 };
+    std::vector<int> counts = { 500'000, 1'000'000, 5'000'000, 10'000'000 };
 
     Benchmark bench_aos;
     Benchmark bench_soa;
